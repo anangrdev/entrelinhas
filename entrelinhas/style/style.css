@@ -1,0 +1,148 @@
+
+:root {
+    --blush: #EBC4C0;
+    --steel: #536A80;
+    --cherry: #A32D4C;
+    --linen: #F3E7D1;
+    --slate: #29333E;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: var(--linen);
+    color: var(--slate);
+}
+
+header {
+    background-color: var(--blush);
+    color: var(--slate);
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 17px;
+    color: var(--slate);
+    letter-spacing: 1px;
+}
+
+.introducao {
+    text-align: center;
+    margin: 45px 0 30px;
+}
+
+.introducao h2 {
+    font-size: 32px;
+    color: var(--cherry);
+    margin-bottom: 12px;
+}
+
+.introducao p {
+    color: var(--steel);
+    font-size: 16px;
+}
+
+.pesquisa {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.pesquisa input {
+    width: 80%;
+    max-width: 500px;
+    padding: 15px 20px;
+    border: 2px solid var(--steel);
+    border-radius: 5px;
+    background-color: #fffaf3;
+    color: var(--slate);
+    font-family: Georgia, serif;
+    font-size: 15px;
+    outline: none;
+}
+
+.pesquisa input:focus {
+    border-color: var(--cherry);
+}
+
+.pesquisa input::placeholder {
+    color: var(--steel);
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 30px;
+    padding: 20px 8%;
+}
+
+.livro {
+    background-color: #fffaf3;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(41, 51, 62, 0.12);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.livro:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px rgba(41, 51, 62, 0.20);
+}
+
+.livro img {
+    width: 100%;
+    height: 270px;
+    object-fit: contain;
+    background-color: var(--linen);
+    padding: 12px;
+}
+
+.informacoes {
+    padding: 20px;
+}
+
+.informacoes h3 {
+    font-size: 19px;
+    color: var(--slate);
+    margin-bottom: 10px;
+}
+
+.informacoes p {
+    color: var(--steel);
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.informacoes span {
+    display: inline-block;
+    background-color: var(--cherry);
+    color: var(--linen);
+    padding: 7px 13px;
+    border-radius: 3px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+footer {
+    background-color: var(--slate);
+    color: var(--linen);
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
